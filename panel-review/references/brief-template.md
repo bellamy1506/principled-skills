@@ -34,6 +34,8 @@ Start with these. Go wider inside the project when your lens needs it, and
 say where you went:
 - <path or evidence pack>
 - <path>
+Read no other brief, report or panel record. Your report stands on the
+project and on this evidence.
 
 Skills: use only <named skills, or none>.
 
@@ -61,6 +63,7 @@ Report shape, about <N> words; use more if the content needs it:
 5. What your approach costs elsewhere
 6. Recommendations (at most <M>)
 7. Anything else: what fits no heading above
+Section 7 is the last section of the report.
 ```
 
 ## Cross-pollination round
@@ -97,6 +100,10 @@ READ-ONLY, as before. About <N> words.
 - The `Skills:` line and "inside the project" keep a reviewer from loading
   the panel skill or reading its design files, where it would learn how its
   report is used.
+- "Read no other brief, report or panel record" is there because briefs
+  and reports are saved as files in the project, where a reviewer that
+  goes wider can open them. It is the only limit on where a reviewer
+  reads; add no other.
 - If a skill for controlled technical English is installed (`asd-ste100`),
   name it in the `Skills:` line and in the report-shape line.
 - A question names an area ("what should change in the checks"). A list of

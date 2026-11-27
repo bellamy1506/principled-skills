@@ -6,7 +6,8 @@ change made in a fresh context does not pull the skill off its purpose.
 
 This is a distillate of the session that wrote the skill, of two months of
 use before it, and of the first field runs after it. The reason behind
-each rule is in the skill's `references/origins.md`.
+each rule is in the skill's `references/origins.md`. The form check's own
+checks are in `test_check_round.py`.
 
 ## The one idea
 
@@ -65,6 +66,8 @@ its bend with it.
   everything the orchestrator writes: the goal line, the lens text, the
   questions, and the choice of which facts to count. The same holds in a
   second round: reviewers see each other's reports, never the synthesis.
+  And in a later panel on the same subject: the earlier synthesis is the
+  orchestrator's view, so only its verified facts travel.
 - **A shared instrument is a shared rut.** Three lenses that look through
   one faulty stand-in return its fault three times, and it reads as
   agreement. The instrument is compared with the real thing before the
@@ -156,6 +159,8 @@ round. The panel is built so that it is possible.
   field panels in a row.
 - **A project's record form replaced the report.** The sections that make
   the orchestrator show its work were dropped at filing.
+- **A later panel was handed the earlier panel's synthesis.** All three
+  lenses returned the idea that synthesis had named as left out.
 - **A first review of field runs scored them against the steps.** The
   owner sent it back to this file.
 

@@ -34,7 +34,11 @@ The skill does not depend on any of those projects.
 | Evidence that only removes a finding opens no round | Evidence from the owner removed two findings and opened no new line of attack. The findings were measured again and dropped. |
 | What a saved round holds | A project's record form dropped several report sections that the chat report had. No panel saved its briefs, so a later review could find a brief leak only in a transcript. |
 | Hand-off routes are candidates | A panel's routes went word for word into a ticket and then into a council. Two overlapped, the builders edited the same lines, and nothing could be stacked. |
-| The reviewer type is installed before the session | Sessions on a fresh machine had no reviewer type. Reviewers ran on a built-in planning agent, and every report ended with that agent's own closing section. |
+| The reviewer type is installed before the session | Sessions on a fresh machine had no reviewer type. Reviewers ran on a built-in planning agent, and every report ended with that agent's own closing section. It happened again on a machine with no setup step, so the brief now says which section is the last. |
+| An earlier panel reaches a later one as facts only | A second panel on one subject pointed its reviewers at the first panel's synthesis and reports. That synthesis named one idea as the strangest left out. All three reports then proposed that idea, and the round could not show whether three lenses reached it or one synthesis did. |
+| The dispatch block is saved, after the reports | Several panels kept no copy of the block, and a later review could not tell what the owner was shown at dispatch. It is saved after the reports return because it holds the expected headlines, and a reviewer can open the round's folder. |
+| Reports are copied, not retyped | Two of three saved reports were condensed by the orchestrator. The originals were gone, and the main idea of the synthesis came from one of them. |
+| A check of the round's form, before and after | Across several panels, the rules that left a file were kept, and the rules that were only a sentence were not. A script now checks the briefs, the dispatch block and the saved round. It cannot judge the lenses. |
 | State the expected cost at dispatch | Rounds in which reviewers ran measurements or web research cost up to about twice a reading round. |
 
 ## Rules that were removed. Do not restore them

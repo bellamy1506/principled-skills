@@ -28,7 +28,7 @@ that it exists before a session starts.
 python ~/.claude/skills/panel-review/scripts/install_reviewer.py
 ```
 
-`council-testing` needs git and Python 3. `panel-review` needs nothing.
+`council-testing` needs git and Python 3. `panel-review` needs Python 3 for its two scripts.
 
 Then ask in plain words: "panel this design", "run a council on the test
 suite, goal under 60 seconds".
@@ -58,6 +58,7 @@ name a file from `design/` in a brief. Each skill's brief templates carry a
 | [`design/PHILOSOPHY.md`](design/PHILOSOPHY.md) | What a skill is underneath: thirteen questions for making one |
 | [`design/panel-review/README.md`](design/panel-review/README.md) | The panel, explained for people |
 | [`design/panel-review/PHILOSOPHY.md`](design/panel-review/PHILOSOPHY.md) | Why the panel is shaped as it is; tests for a change |
+| [`design/panel-review/test_check_round.py`](design/panel-review/test_check_round.py) | Checks of the panel's form check in a temporary folder |
 | [`design/council-testing/README.md`](design/council-testing/README.md) | The council, explained for people |
 | [`design/council-testing/PHILOSOPHY.md`](design/council-testing/PHILOSOPHY.md) | Why the council is shaped as it is; tests for a change |
 | [`design/council-testing/test_council.py`](design/council-testing/test_council.py) | Checks of the council script in a scratch repository |

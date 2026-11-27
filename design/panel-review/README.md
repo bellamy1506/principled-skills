@@ -9,7 +9,7 @@ A skill for Claude Code and other agents that load `SKILL.md` skills.
 ![type](https://img.shields.io/badge/type-agent_skill-4b5563)
 ![reviewers](https://img.shields.io/badge/reviewers-read--only-2563eb)
 ![default model](https://img.shields.io/badge/default-Sonnet_·_high_effort-0f766e)
-![status](https://img.shields.io/badge/status-three_field_runs-0f766e)
+![status](https://img.shields.io/badge/status-eight_field_runs-0f766e)
 
 [Overview](#overview) · [How it works](#how-it-works) · [Quick start](#quick-start) · [Design principles](#design-principles) · [FAQ](#faq)
 
@@ -76,14 +76,15 @@ flowchart LR
    preferred answer. Check the instrument against the real thing first.
 3. **Brief each reviewer.** Same body, different lens.
 4. **Dispatch all three at once**, read-only, and show the owner the goal
-   and each lens with its expected headline.
+   and each lens with its expected headline. A script checks the briefs
+   first.
 5. **Verify** the facts the reports stand on.
 6. **Synthesise**, and record what was left out and what would have made
    it work.
 7. **Optionally, one more round** when a proved discovery, from a lens, the
    orchestrator or the owner, could set off new ideas in the lenses.
 8. **Report** in chat and save the pack, the briefs, the reports, the
-   synthesis and process notes.
+   synthesis and process notes. The script checks the saved round.
 
 ## Quick start
 
@@ -229,12 +230,14 @@ panel-review/
 │   ├── variants.md               graded rubrics, research-then-resume, disjoint panels
 │   └── origins.md                the incident behind each rule
 ├── assets/panel-reviewer.md      read-only reviewer agent definition
-└── scripts/install_reviewer.py   installs that definition
+└── scripts/
+    ├── install_reviewer.py       installs that definition
+    └── check_round.py            checks a round's form before dispatch and after saving
 ```
 
 ## Status
 
-Three panels have run from the skill on real work, and the skill was
+Eight panels have run from the skill on real work, and the skill was
 changed from what they showed. The second round, graded rubrics and
 research-then-resume have not run yet.
 

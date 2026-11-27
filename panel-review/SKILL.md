@@ -166,6 +166,12 @@ its evidence, and hide work that would anchor the reviewer. For a large
 subject, write one evidence pack (figures and paths only) and point all
 three briefs at it.
 
+**An earlier panel reaches a later one as facts only.** Its synthesis holds
+conclusions, and its list of ideas left out is a list of candidate answers.
+Put the facts it verified into the new pack, each with its command or
+source. A pack or brief names no file inside an earlier panel's record; if
+a measurement lives there, put its figures in the pack.
+
 **Check the instrument before dispatch.** Evidence often reaches a reviewer
 through a stand-in for the real thing: a test page for the device, a sandbox
 for the live system, a score for a listener. Three reviewers who share a faulty
@@ -191,7 +197,9 @@ same; only the lens paragraph differs. Each brief:
    answer.
 3. Names where to start reading, and lets the reviewer go wider inside the
    project when its lens needs it. It says where it went. A lens often
-   finds its best material somewhere you did not think to name.
+   finds its best material somewhere you did not think to name. Briefs and
+   reports are files in the project too, so the brief tells the reviewer
+   to read no other brief, report or panel record.
 4. Names the skills the reviewer may load. It must not load this one.
 5. Asks numbered questions. Each names an area and lists no candidate
    answers.
@@ -206,17 +214,31 @@ same; only the lens paragraph differs. Each brief:
 8. Asks what its approach costs elsewhere. You need this to temper it.
 9. Says that disagreement with the brief is a valid finding.
 10. Gives a report shape with a free last section and a generous length,
-    so that an idea that fits no heading still has a place.
+    so that an idea that fits no heading still has a place. The free
+    section is the last one: a built-in agent type adds a closing section
+    of its own unless the brief says where the report ends.
 
 Do not tell a reviewer that its lens may be the weak one, and do not ask it
 to seek agreement. Write the brief so that a fresh specialist understands it
 fully and cannot fall into your earlier reasoning.
+
+Write each brief to a file in the round's folder, the place where step 8
+saves the round. The check in step 4 reads them there.
 
 ### 4. Dispatch all three in one message
 
 As you dispatch, post this block in chat. The round is won or lost at lens
 choice, and the owner is the only outside eye on that choice before the
 round is spent. The block shows your work to that eye.
+
+Write the block to a file outside the project. Then, in this skill's
+directory, run:
+
+    python scripts/check_round.py before <round folder> --block <file>
+
+It compares the three briefs, looks for a path into another panel's work,
+and prints the block to post. Correct each `FAIL` line before you
+dispatch. It checks form only. The lenses are still yours to get right.
 
 ```
 Goal: <the goal line, word for word as the briefs carry it>
@@ -229,8 +251,9 @@ Expected cost: <tokens or money>
 ```
 
 The expected headlines are the ones from your paper check in step 1.
-Reviewers do not see this block. Do not wait for an answer; the owner asked
-for the panel and can stop it.
+Reviewers do not see this block: it holds the headlines you expect from
+them. Keep it out of the project until every report is back. Do not wait
+for an answer; the owner asked for the panel and can stop it.
 
 - **Together, in one message.** A reviewer that starts after another has
   reported is anchored to it.
@@ -248,7 +271,8 @@ for the panel and can stop it.
   keeps its shell so that it can run checks.
   `python scripts/install_reviewer.py` (in this skill's directory) copies
   the `panel-reviewer` definition into `~/.claude/agents`. A machine's setup
-  script can run it so the type exists before a session starts. If you run
+  script, or a hook at session start, can run it so the type exists before
+  the next session. If you run
   it during a session, use the fallback for this round; do not assume the
   new type has loaded.
 
@@ -382,7 +406,11 @@ Save the whole round, so that a later reader can check it without you:
   top;
 - the three briefs as sent. They are the only proof that your reasoning
   stayed out;
-- the three reports verbatim;
+- the dispatch block as you posted it, added only after the reports are
+  back. It is the record of what the owner was shown;
+- the three reports, copied from each reviewer's hand-back and not
+  retyped. A report that you cannot save word for word begins
+  `NOT VERBATIM:` and the reason;
 - the synthesis with all seven sections above;
 - short process notes: what in this skill helped, what was missing or
   wasteful, and what you would change. A later review of this skill reads
@@ -393,6 +421,9 @@ records. That form can add headings. It cannot drop one of the seven
 sections. If the project has no such place, make a panel results directory
 with one folder per panel, named for the subject, and title each report by
 subject and lens.
+
+Then run `python scripts/check_round.py after <round folder>`. Correct each
+`FAIL` line, and give the owner each `TELL THE OWNER` line in chat.
 
 ## Later rounds
 
